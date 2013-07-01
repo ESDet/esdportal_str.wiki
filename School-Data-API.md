@@ -2,6 +2,8 @@ School data is available via a read-only API.
 
 The current API base path is /api/1.0/
 
+A development deployment of the API is available at http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/
+
 The default output format is XML. Other formats include bencode, json, jsonp, and serialized PHP (php). For example, add ".json/" as a suffix to receive JSON data.
 
 ## Resources
@@ -31,7 +33,7 @@ POST parameter: tid (term id as found in "List terms in a vocabulary")
 
 Example: get content related to Weston Preparatory Academy as JSON
 ```
-curl --data '{"tid":"166"}' --header "Conplication/json" -D - 'http://portaldev/api/1.0/taxonomy_term/selectNodes.json'
+curl --data '{"tid":"166"}' --header "Conplication/json" -D - 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_term/selectNodes.json'
 ```
 
 ### Retrieve dataset
