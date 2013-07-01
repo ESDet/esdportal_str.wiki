@@ -40,7 +40,7 @@ curl --data '{"tid":"166"}' --header "Conplication/json" -D - 'http://v2.dev.por
 
 `views/[view_id]`
 
-[view_id] is one of ESD's [public datasets][Public datasets], for example `meap_2012`
+[view_id] is one of ESD's [public datasets](Public datasets), for example `meap_2012`
 
 GET parameters:
 * fields[bcode]=bcode (optional, return single record)
