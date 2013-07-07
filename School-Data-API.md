@@ -21,7 +21,7 @@ Different types of data are available through different resources:
 POST paramter: vid (vocabulary id as found in "list all vocabularies")
 
 Example: get all terms in "schools" vocabulary as JSONP with callback hihihi
-```
+```shell
 curl 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_vocabulary.json/?callback=hihihi'
 ```
 
@@ -32,8 +32,8 @@ curl 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_vocabula
 POST parameter: tid (term id as found in "List terms in a vocabulary")
 
 Example: get content related to Weston Preparatory Academy as JSON
-```
-curl --data '{"tid":"166"}' --header "Conplication/json" -D - 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_term/selectNodes.json'
+```shell
+curl --data '{"tid":"166"}' --header "application/json" -D - 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_term/selectNodes.json'
 ```
 
 ### Retrieve dataset
@@ -48,11 +48,11 @@ GET parameters:
 * offset=n (offset from start)
 
 Example: get records 11-20 of meap_2012 dataset as serialized PHP
-```
+```shell
 curl 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.php/?limit=10&offset=1'
 ```
 
 Example: get a single school's data
-```
+```shell
 curl 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.json/?filters[bcode]=4066'
 ```
