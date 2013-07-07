@@ -7,3 +7,7 @@ Datasets filterable by bcode:
 * esd_k8_2013
 * esd_hs_2013
 * fiveessentials_2013
+
+Notes:
+
+Some MEAP dataset values have been modified: interpret a value of `9` to mean `less than 10` 
