@@ -18,11 +18,13 @@ Different types of data are available through different resources:
 
 `taxonomy_vocabulary/getTree`
 
-POST paramter: vid (vocabulary id as found in "list all vocabularies")
+POST paramters:
+* vid (vocabulary id as found in "list all vocabularies")
+* load_entities (bool, whether or not to load additional fields)
 
 Example: get all terms in "schools" vocabulary as JSONP with callback hihihi
 ```shell
-curl -D - --data '{"vid":"4"}' --header 'Content-type: application/json' 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_vocabulary/getTree.json/'
+curl -D - --data '{"vid":"4","load_entities":"1"}' --header 'Content-type: application/json' 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_vocabulary/getTree.json/'
 ```
 
 ### Get a term's related content
