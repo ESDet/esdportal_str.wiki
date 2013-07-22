@@ -33,7 +33,7 @@ POST parameter: tid (term id as found in "List terms in a vocabulary")
 
 Example: get content related to Weston Preparatory Academy as JSON
 ```shell
-curl --data '{"tid":"166"}' --header "application/json" -D - 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_term/selectNodes.json'
+curl --data '{"tid":"166"}' --header "Content-type: application/json" -D - 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_term/selectNodes.json'
 ```
 
 ### Retrieve dataset
