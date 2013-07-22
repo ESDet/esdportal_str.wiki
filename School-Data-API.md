@@ -22,7 +22,7 @@ POST paramter: vid (vocabulary id as found in "list all vocabularies")
 
 Example: get all terms in "schools" vocabulary as JSONP with callback hihihi
 ```shell
-curl 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_vocabulary.json/?callback=hihihi'
+curl -D - --data '{"vid":"4"}' --header 'Content-type: application/json' 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_vocabulary/getTree.json/'
 ```
 
 ### Get a term's related content
