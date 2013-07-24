@@ -11,3 +11,5 @@ Datasets filterable by bcode:
 Notes:
 
 Some MEAP dataset values have been modified: interpret a value of `9` to mean `less than 10` 
+
+In the ACT dataset, interpret NULL as "masked data" - i.e. the number tested was less than 10.
