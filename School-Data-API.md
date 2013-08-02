@@ -45,7 +45,7 @@ curl --data '{"tid":"166"}' --header "Content-type: application/json" -D - 'http
 [view_id] is one of ESD's [public datasets](Public datasets), for example `meap_2012`
 
 GET parameters:
-* fields[bcode]=bcode (optional, return single record)
+* filters[bcode]=bcode (optional, return single record)
 * limit=n (number of records to return)
 * offset=n (offset from start)
 
@@ -56,5 +56,5 @@ curl 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.p
 
 Example: get a single school's data
 ```shell
-curl 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.json/?filters[bcode]=4066'
+curl -g 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.json/?filters[bcode]=4066'
 ```
