@@ -4,6 +4,8 @@ The current API base path is /api/1.0/
 
 A development deployment of the API is available at http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/
 
+The production deployment will live at https://portal.excellentschoolsdetroit.org/api/1.0/ - this will launch sometime around August 5th.
+
 The default output format is XML. Other formats include bencode, json, jsonp, and serialized PHP (php). For example, add ".json/" as a suffix to receive JSON data.
 
 ## Resources
