@@ -1,10 +1,6 @@
 School data is available via a read-only API.
 
-The current API base path is /api/1.0/
-
-A development deployment of the API is available at http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/
-
-The production deployment will live at https://portal.excellentschoolsdetroit.org/api/1.0/ - this will launch sometime around August 5th.
+The current API base path is https://portal.excellentschoolsdetroit.org/api/1.0/
 
 The default output format is XML. Other formats include bencode, json, jsonp, and serialized PHP (php). For example, add ".json/" as a suffix to receive JSON data.
 
@@ -26,7 +22,7 @@ POST paramters:
 
 Example: get all terms in "schools" vocabulary as JSONP with callback hihihi
 ```shell
-curl -D - --data '{"vid":"4","load_entities":"1"}' --header 'Content-type: application/json' 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_vocabulary/getTree.json/'
+curl -D - --data '{"vid":"4","load_entities":"1"}' --header 'Content-type: application/json' 'https://portal.excellentschoolsdetroit.org/api/1.0/taxonomy_vocabulary/getTree.json/'
 ```
 
 ### Get a term's related content
@@ -37,7 +33,7 @@ POST parameter: tid (term id as found in "List terms in a vocabulary")
 
 Example: get content related to Weston Preparatory Academy as JSON
 ```shell
-curl --data '{"tid":"166"}' --header "Content-type: application/json" -D - 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/taxonomy_term/selectNodes.json'
+curl --data '{"tid":"166"}' --header "Content-type: application/json" -D - 'https://portal.excellentschoolsdetroit.org/api/1.0/taxonomy_term/selectNodes.json'
 ```
 
 ### Retrieve dataset
@@ -53,10 +49,10 @@ GET parameters:
 
 Example: get records 11-20 of meap_2012 dataset as serialized PHP
 ```shell
-curl 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.php/?limit=10&offset=1'
+curl 'https://portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.php/?limit=10&offset=1'
 ```
 
 Example: get a single school's data
 ```shell
-curl -g 'http://v2.dev.portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.json/?filters[bcode]=4066'
+curl -g 'https://portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.json/?filters[bcode]=4066'
 ```
