@@ -31,9 +31,9 @@ curl -D - --data '{"vid":"4","load_entities":"1"}' --header 'Content-type: appli
 
 POST parameter: tid (term id as found in "List terms in a vocabulary")
 
-Example: get content related to Weston Preparatory Academy as JSON
+Example: get content related to Aisha Shule/WEB Dubois Prep. Academy School as JSON
 ```shell
-curl --data '{"tid":"166"}' --header "Content-type: application/json" -D - 'https://portal.excellentschoolsdetroit.org/api/1.0/taxonomy_term/selectNodes.json'
+curl --data '{"tid":"2121"}' --header "Content-type: application/json" -D - 'https://portal.excellentschoolsdetroit.org/api/1.0/taxonomy_term/selectNodes.json'
 ```
 
 ### Retrieve dataset
