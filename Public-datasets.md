@@ -11,6 +11,10 @@ Datasets filterable by bcode:
 * act_2012
 * act_2013
 
+Non-bcode datasets:
+
+* earlychild
+
 Notes:
 
 Some MEAP dataset values have been modified: interpret a value of `9` to mean `less than 10` 
