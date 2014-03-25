@@ -1,7 +1,6 @@
-
-| Field                      | Type                   | Null | Key | Default | Extra |
-|----------------------------|------------------------|------|-----|---------|-------|
-| buildingcode               | int(10) unsigned       | NO   | PRI | 0       |       |
+| Field                      | Type                   | Null | Key | Default | Extra | Notes |
+|----------------------------|------------------------|------|-----|---------|-------|-------|
+| buildingcode               | int(10) unsigned       | NO   | PRI | 0       |       |filterable via API via bcode param|
 | buildingname               | varchar(255)           | YES  |     | NULL    |       |
 | SchoolCategory             | varchar(255)           | YES  |     | NULL    |       |
 | entitytypename             | varchar(255)           | YES  |     | NULL    |       |
