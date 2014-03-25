@@ -1,6 +1,6 @@
-+----------------------------+------------------------+------+-----+---------+-------+
+
 | Field                      | Type                   | Null | Key | Default | Extra |
-+----------------------------+------------------------+------+-----+---------+-------+
+|----------------------------|------------------------|------|-----|---------|-------|
 | buildingcode               | int(10) unsigned       | NO   | PRI | 0       |       |
 | buildingname               | varchar(255)           | YES  |     | NULL    |       |
 | SchoolCategory             | varchar(255)           | YES  |     | NULL    |       |
@@ -59,4 +59,3 @@
 | mature_ltrgrade            | varchar(255)           | YES  |     | NULL    |       |
 | turnaround_designation     | varchar(255)           | YES  |     | NULL    |       |
 | newschool_designation      | varchar(255)           | YES  |     | NULL    |       |
-+----------------------------+------------------------+------+-----+---------+-------+
