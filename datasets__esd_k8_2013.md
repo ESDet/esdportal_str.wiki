@@ -1,21 +1,21 @@
 | Field                      | Type                   | Null | Key | Default | Extra | Notes |
 |----------------------------|------------------------|------|-----|---------|-------|-------|
 | buildingcode               | int(10) unsigned       | NO   | PRI | 0       |       |filterable via API via bcode param|
-| buildingname               | varchar(255)           | YES  |     | NULL    |       |
-| SchoolCategory             | varchar(255)           | YES  |     | NULL    |       |
-| entitytypename             | varchar(255)           | YES  |     | NULL    |       |
-| entitycharteringagencyname | varchar(255)           | YES  |     | NULL    |       |
-| entityactualgrades         | varchar(255)           | YES  |     | NULL    |       |
-| total_enrollment           | int(10) unsigned       | YES  |     | NULL    |       |
-| pr2_math                   | decimal(16,8) unsigned | YES  |     | NULL    |       |
-| pr2_math_pts               | int(10) unsigned       | YES  |     | NULL    |       |
-| pr2_math_ptsps             | int(10) unsigned       | YES  |     | NULL    |       |
-| pr2_ela                    | decimal(16,8) unsigned | YES  |     | NULL    |       |
-| pr2_ela_pts                | int(10) unsigned       | YES  |     | NULL    |       |
-| pr2_ela_ptsps              | int(10) unsigned       | YES  |     | NULL    |       |
-| pr2_other                  | decimal(16,8) unsigned | YES  |     | NULL    |       |
-| pr2_other_pts              | int(10) unsigned       | YES  |     | NULL    |       |
-| pr2_other_ptsps            | int(10) unsigned       | YES  |     | NULL    |       |
+| buildingname               | varchar(255)           | YES  |     | NULL    |       |School Name|
+| SchoolCategory             | varchar(255)           | YES  |     | NULL    |       |ESD-assigned School Category|
+| entitytypename             | varchar(255)           | YES  |     | NULL    |       |School Type: LEA/PSA/Non-Public|
+| entitycharteringagencyname | varchar(255)           | YES  |     | NULL    |       |Chartering Agency (W/A)|
+| entityactualgrades         | varchar(255)           | YES  |     | NULL    |       |Actual Grades Served|
+| total_enrollment           | int(10) unsigned       | YES  |     | NULL    |       |Total Enrollment (Fall 2012)|
+| pr2_math                   | decimal(16,8) unsigned | YES  |     | NULL    |       |Math Proficiency Rate (2-Year Average)|
+| pr2_math_pts               | int(10) unsigned       | YES  |     | NULL    |       |Math Points Earned|
+| pr2_math_ptsps             | int(10) unsigned       | YES  |     | NULL    |       |Math Total Possible Points|
+| pr2_ela                    | decimal(16,8) unsigned | YES  |     | NULL    |       |ELA (Reading + Writing) Proficiency Rate (2-Year Average)|
+| pr2_ela_pts                | int(10) unsigned       | YES  |     | NULL    |       |English Points Earned|
+| pr2_ela_ptsps              | int(10) unsigned       | YES  |     | NULL    |       |English Points Possible|
+| pr2_other                  | decimal(16,8) unsigned | YES  |     | NULL    |       |Other (Science & Social Studies) Proficiency Rate (2-Year Average)|
+| pr2_other_pts              | int(10) unsigned       | YES  |     | NULL    |       |Other Points Earned|
+| pr2_other_ptsps            | int(10) unsigned       | YES  |     | NULL    |       |Other Points Possible|
 | pts_status                 | int(10) unsigned       | YES  |     | NULL    |       |
 | ptspos_status              | int(10) unsigned       | YES  |     | NULL    |       |
 | status_pct                 | decimal(16,8) unsigned | YES  |     | NULL    |       |
