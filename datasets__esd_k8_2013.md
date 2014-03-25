@@ -16,10 +16,10 @@
 | pr2_other                  | decimal(16,8) unsigned | YES  |     | NULL    |       |Other (Science & Social Studies) Proficiency Rate (2-Year Average)|
 | pr2_other_pts              | int(10) unsigned       | YES  |     | NULL    |       |Other Points Earned|
 | pr2_other_ptsps            | int(10) unsigned       | YES  |     | NULL    |       |Other Points Possible|
-| pts_status                 | int(10) unsigned       | YES  |     | NULL    |       |
-| ptspos_status              | int(10) unsigned       | YES  |     | NULL    |       |
-| status_pct                 | decimal(16,8) unsigned | YES  |     | NULL    |       |
-| status_ltrgrade            | varchar(255)           | YES  |     | NULL    |       |
+| pts_status                 | int(10) unsigned       | YES  |     | NULL    |       |Total points earned in Status Category (pr2_math + pr2_ela + pr2_other)|
+| ptspos_status              | int(10) unsigned       | YES  |     | NULL    |       |Total points possible in Status Category (pr2_math_ptsps + pr2_ela_ptsps + pr2_other_ptsps)|
+| status_pct                 | decimal(16,8) unsigned | YES  |     | NULL    |       |Status percentage grade (pts_status/ptspos_status)|
+| status_ltrgrade            | varchar(255)           | YES  |     | NULL    |       |Status Letter Grade|
 | plc_comp                   | decimal(16,8) unsigned | YES  |     | NULL    |       |
 | plc_comp_pts               | int(10) unsigned       | YES  |     | NULL    |       |
 | plc_comp_ptsps             | int(10) unsigned       | YES  |     | NULL    |       |
