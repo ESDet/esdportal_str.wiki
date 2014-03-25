@@ -4,8 +4,8 @@ Datasets filterable by bcode:
 * meap_2010
 * meap_2011
 * meap_2012
-* esd_k8_2013
-* esd_k8_2013_r1 - Spring 2014 updates - schema diff described in a to-be-posted spreadsheet
+* [esd_k8_2013](datasets/esd_k8_2013)
+* [esd_k8_2013_r1](datasets/esd_k8_2013_r1) - Spring 2014 updates - schema diff described in a to-be-posted spreadsheet
 * esd_hs_2013
 * fiveessentials_2013
 * act_2011
