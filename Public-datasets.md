@@ -5,7 +5,7 @@ Datasets filterable by bcode:
 * meap_2011
 * meap_2012
 * esd_k8_2013
-* esd_k8_2013_r1 - Spring 2014 updates - schema diff described in a spreadsheet - also note that "studchrs" is now "studcrhs" - probable typo
+* esd_k8_2013_r1 - Spring 2014 updates - schema diff described in a to-be-posted spreadsheet
 * esd_hs_2013
 * fiveessentials_2013
 * act_2011
