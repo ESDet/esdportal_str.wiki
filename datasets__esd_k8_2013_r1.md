@@ -1,12 +1,12 @@
 | Field              | Type                   | Null | Key | Default | Extra | Notes |
 |--------------------|------------------------|------|-----|---------|-------|-------|
-| buildingcode       | int(10) unsigned       | NO   | PRI | 0       |       | filterable via api with bcode param |
-| buildingname       | varchar(255)           | YES  |     | NULL    |       |
-| SchoolCategory     | varchar(255)           | YES  |     | NULL    |       |
-| total_pct          | decimal(16,8) unsigned | YES  |     | NULL    |       |
-| total_ltrgrade     | varchar(255)           | YES  |     | NULL    |       |
-| status_pct         | decimal(16,8) unsigned | YES  |     | NULL    |       |
-| status_ltrgrade    | varchar(255)           | YES  |     | NULL    |       |
+| buildingcode       | int(10) unsigned       | NO   | PRI | 0       |       | MDE-assigned building code (State ID) |
+| buildingname       | varchar(255)           | YES  |     | NULL    |       | School name (ESD's "technical" school name) |
+| SchoolCategory     | varchar(255)           | YES  |     | NULL    |       | ESD School Category |
+| total_pct          | decimal(16,8) unsigned | YES  |     | NULL    |       | Cumulative Percentage - For mature/new: sum of status_partpct, progress_partpct, culture_partpct, and other_partpct, divided by 100. For turnaround schools: sum of progress_partpct, culture_partpct, and altother_partpct, divded by 70. To make the calculation of their other points fair, turnaround schools' other points are scaled to 7, instead of 10 (that total is "altother_partpct"). That way, student characteristics can contribute up to a 10% boost in your total_pct for both mature/new (10 out of 100) and turnaround (7 out of 70). |
+| total_ltrgrade     | varchar(255)           | YES  |     | NULL    |       | Cumulative Letter Grade |
+| status_pct         | decimal(16,8) unsigned | YES  |     | NULL    |       | Status Category Percentage - pts_status divded by ptspos_status |
+| status_ltrgrade    | varchar(255)           | YES  |     | NULL    |       | Status Category Letter Grade |
 | progress_pct       | decimal(16,8) unsigned | YES  |     | NULL    |       |
 | progress_ltrgrade  | varchar(255)           | YES  |     | NULL    |       |
 | culture_pct        | decimal(16,8) unsigned | YES  |     | NULL    |       |
