@@ -7,7 +7,7 @@
 * [esd_k8_2013](datasets__esd_k8_2013)
 * [esd_k8_2013_r1](datasets__esd_k8_2013_r1) - Spring 2014 updates - schema diff described in a to-be-posted spreadsheet
 * esd_hs_2013
-* fiveessentials_2013
+* fiveessentials_2013 [Code Dictionary](fiveessentials_2013_dictionary)
 * act_2011
 * act_2012
 * act_2013
