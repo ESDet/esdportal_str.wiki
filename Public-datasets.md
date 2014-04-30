@@ -31,3 +31,7 @@ In the ACT dataset, interpret NULL as "masked data" - i.e. the number tested was
 Currently, we've got @esd_hs_2013@, @esd_k8_2013@ and @esd_k8_2013_r1@ - the 2013 tables are the first round of data, and _r1 indicates the first revision.
 
 @esd_k8_2013_r1@ has not only revised scores, but also some schema changes. @todo describe changes
+
+##License
+
+The esdportal_str API is made available under the Open Database License: http://opendatacommons.org/licenses/odbl/1.0/. Any rights in individual contents of the database are licensed under the Database Contents License unless otherwise noted: http://opendatacommons.org/licenses/dbcl/1.0/ - See more at: http://opendatacommons.org/licenses/odbl/#sthash.jcaqZB4B.dpuf
