@@ -1,5 +1,4 @@
-| Measure | Measure Name                              | Measure Type |   |   | Other Variables       | Coding                                              |
-|   Code  |                                           |              |   |   |                       |                                                     |
+| Measure Code | Measure Name                              | Measure Type |   |   | Other Variables       | Coding                                              |
 |---------|-------------------------------------------|--------------|---|---|-----------------------|-----------------------------------------------------|
 | ACNO    | Peer Support for Academic Work            | Student      |   |   | School Reporting Slug | 5Essentials Internal School Identifier              |
 | CLAR    | Course Clarity                            | Student      |   |   | State_Schl_ID         | School's State Identifier                           |
