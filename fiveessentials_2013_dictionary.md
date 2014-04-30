@@ -13,8 +13,7 @@ The 5Essentials survey asks different questions of students and teachers, you wi
 | INFL    | Teacher Influence                         | Teacher      |   |   | Student_Lazy_Rate     | Percentage of "lazy" respondents for students       |
 | INST    | Principal Instructional Leadership        | Teacher      |   |   | Teacher_Lazy_Rate     | Percentage of "lazy" respondents for teachers       |
 | MATH    | Math Instruction                          | Student      |   |   | Student_N             | Total number of students listed on roster           |
-| OUTR    | Outreach to Parents                       | Teacher      |   |   | Teacher_N             | Total number of teachers listed                     |
-|         |                                           |              |   |   |                       |   on roster                                         |
+| OUTR    | Outreach to Parents                       | Teacher      |   |   | Teacher_N             | Total number of teachers listed on roster                                         |
 | PART    | Parent Involvement in School              | Teacher      |   |   | Net5E                 | Net 5Essentials Score (# strong - # weak)           |
 | PEER    | Student Classroom Behavior                | Student      |   |   | Category_5e           | Category of Improvement                             |
 |         |                                           |              |   |   |                       |     Not Yet Organized: 1                            |
