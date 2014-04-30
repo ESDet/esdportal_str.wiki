@@ -1,3 +1,5 @@
+The 5Essentials survey asks different questions of students and teachers, you will see under the  "Measure Type" column which group the indicator falls under. In order for final measures to be given for any indicator, a school must receive a 50% response rate for that group.
+
 | Measure Code | Measure Name                              | Measure Type |   |   | Other Variables       | Coding                                              |
 |---------|-------------------------------------------|--------------|---|---|-----------------------|-----------------------------------------------------|
 | ACNO    | Peer Support for Academic Work            | Student      |   |   | School Reporting Slug | 5Essentials Internal School Identifier              |
