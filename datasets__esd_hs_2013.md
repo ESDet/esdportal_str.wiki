@@ -1,5 +1,5 @@
 | Field                      | Type                   | Null | Key | Default | Extra |
-+----------------------------+------------------------+------+-----+---------+-------+
+|----------------------------|------------------------|------|-----|---------|-------|
 | buildingcode               | int(10) unsigned       | NO   | PRI | 0       |       |
 | buildingname               | varchar(255)           | YES  |     | NULL    |       |
 | SchoolCategory             | varchar(255)           | YES  |     | NULL    |       |
