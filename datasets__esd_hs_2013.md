@@ -57,4 +57,3 @@
 | mature_ltrgrade            | varchar(255)           | YES  |     | NULL    |       |
 | turnaround_designation     | varchar(255)           | YES  |     | NULL    |       |
 | newschool_designation      | varchar(255)           | YES  |     | NULL    |       |
-+----------------------------+------------------------+------+-----+---------+-------+
