@@ -14,7 +14,7 @@
 
 ## Non-bcode datasets
 
-* earlychild
+* [earlychild](datasets__earlychild)
 
 ## Notes
 
