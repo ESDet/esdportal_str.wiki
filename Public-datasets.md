@@ -5,7 +5,7 @@
 * [meap_2011](datasets__meap_2011)
 * [meap_2012](datasets__meap_2012)
 * [esd_k8_2013](datasets__esd_k8_2013)
-* [esd_k8_2013_r1](datasets__esd_k8_2013_r1) - Spring 2014 updates - schema diff described in a to-be-posted spreadsheet
+* [esd_k8_2013_r1](datasets__esd_k8_2013_r1) - Spring 2014 updates
 * [esd_hs_2013](datasets__esd_hs_2013)
 * [fiveessentials_2013](datasets__fiveessentials_2013) - [Code Dictionary](fiveessentials_2013_dictionary)
 * [act_2011](datasets__act_2011)
@@ -28,9 +28,9 @@ In the ACT dataset, interpret NULL as "masked data" - i.e. the number tested was
 
 ### ESD K8 Scores
 
-Currently, we've got @esd_hs_2013@, @esd_k8_2013@ and @esd_k8_2013_r1@ - the 2013 tables are the first round of data, and _r1 indicates the first revision.
+Currently, we've got `esd_hs_2013`, `esd_k8_2013` and `esd_k8_2013_r1` - the 2013 tables are the first round of data, and _r1 indicates the first revision.
 
-@esd_k8_2013_r1@ has not only revised scores, but also some schema changes. @todo describe changes
+`esd_k8_2013_r1` has not only revised scores, but also some schema changes.
 
 ##License
 
