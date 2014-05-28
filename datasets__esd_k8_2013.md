@@ -1,3 +1,7 @@
+##License
+
+The esdportal_str API is made available under the Open Database License: http://opendatacommons.org/licenses/odbl/1.0/. Any rights in individual contents of the database are licensed under the Database Contents License unless otherwise noted: http://opendatacommons.org/licenses/dbcl/1.0/. See more at http://opendatacommons.org/licenses/odbl/summary/.
+
 | Field                      | Type                   | Null | Key | Default | Extra | Notes |
 |----------------------------|------------------------|------|-----|---------|-------|-------|
 | buildingcode               | int(10) unsigned       | NO   | PRI | 0       |       |filterable via API via bcode param|
