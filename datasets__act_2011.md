@@ -1,3 +1,13 @@
+## Source
+
+http://www.michigan.gov/mde/0,4615,7-140-22709_35150_47475---,00.html
+
+## License
+
+This data is released by the State of Michigan as public domain.
+
+## Schema
+
 | Field                 | Type                  | Null | Key | Default | Extra |
 |-----------------------|-----------------------|------|-----|---------|-------|
 | SchoolType            | varchar(255)          | YES  |     | NULL    |       |
