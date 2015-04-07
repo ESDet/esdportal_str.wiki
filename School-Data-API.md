@@ -20,7 +20,7 @@ POST paramters:
 * vid (vocabulary id as found in "list all vocabularies")
 * load_entities (bool, whether or not to load additional fields)
 
-Example: get all terms in "schools" vocabulary as JSONP with callback hihihi
+Example: get all terms in "schools" vocabulary as JSON
 ```shell
 curl -D - --data '{"vid":"4","load_entities":"1"}' --header 'Content-type: application/json' 'https://portal.excellentschoolsdetroit.org/api/1.0/taxonomy_vocabulary/getTree.json/'
 ```
