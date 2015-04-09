@@ -7,7 +7,7 @@ http://michigan.gov/mde/0,1607,7-140-22709_31168_31530---,00.html
 This data is released by the State of Michigan as public domain.
 ## Note
 
-The schema for the datasets meap_201x are the same for each year. The year indicates when the tests were taken, for example the meap_2013 dataset includes information for the 2013-14 school year since the MEAP tests were taken in the Fall of 2013.
+The schema for the datasets meap_201x are the same for each year. The year indicates when the tests were taken, for example the meap_2013 dataset includes information for the 2013-14 school year since the MEAP tests were taken in the Fall of 2013 (as can be seen as the value of the 'SchoolYear' field).
 
 ## Schema
 
