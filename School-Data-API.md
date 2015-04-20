@@ -56,3 +56,17 @@ Example: get a single school's data
 ```shell
 curl -g 'https://portal.excellentschoolsdetroit.org/api/1.0/views/meap_2012.json/?filters[bcode]=4066'
 ```
+
+### New special endpoints
+
+#### ec_state_ratings
+
+This endpoint provides the most recent Early Childhood Center state ratings.
+
+#### Get most recent set of ratings for all schools
+
+`ec_state_ratings`
+
+#### Get single school's most recent rating
+
+`ec_state_ratings/:esd_ec_id`
