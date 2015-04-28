@@ -103,7 +103,7 @@ The Early Childhood dataset is formatted using JSON API -- a standardized way to
 
 In JSON API format, our dataset becomes a collection of "resource objects," with each record for a unique early childhood center being a single "resource object." We can return the "root" of a resource object and it will contain, at minimum, an "id" and "type." 
 
-In the case of requesting records form `api/1.0/ecs`, every record will have a type of `ecs` (early childhood centers). Numerous IDs are included for each early childhood center - most notably, "field_esd_ec_id" is ESD's unique identifier for each center. Additionally, "tid" is its database id, "uuid" is generated arbitrarily each time the dataset is loaded and can be used to internally fetch information, and "field_state_license_id" is the unaltered State of Michigan license number. 
+In the case of requesting records form `api/1.0/ecs`, every record returned in the `data` array will have a type of `ecs` (early childhood centers). Numerous IDs are included for each early childhood center - most notably, "field_esd_ec_id" is ESD's unique identifier for each center. Additionally, "tid" is its database id, "uuid" is generated arbitrarily each time the dataset is loaded and can be used to internally fetch information, and "field_state_license_id" is the unaltered State of Michigan license number. 
 
 We also know that each center in our dataset may have associated information, like a profile. JSON API lets us easily organize this additional information through "resource relationships," meaning that a resource object can be connected to another resource object. 
 
