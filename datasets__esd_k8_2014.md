@@ -59,4 +59,3 @@ The esdportal_str API is made available under the Open Database License: http://
 | total_pct_org              | decimal(16,8) unsigned | YES  |     | NULL    |       |
 | lowstat_pct                | decimal(16,8) unsigned | YES  |     | NULL    |       |
 | lowstat_ltrgrade           | varchar(255)           | YES  |     | NULL    |       |
-|----------------------------|------------------------|------|-----|---------|-------|
